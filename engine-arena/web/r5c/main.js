@@ -1,4 +1,4 @@
-import init,{WebRenderer} from '../r1/pkg/zoria_renderer.js';
+import init,{WebRenderer} from '../r1/pkg-r4/zoria_renderer.js';
 const status=document.querySelector('#status'),exposure=document.querySelector('#exposure');
 try{
  await init();const response=await fetch('../r1/model.glb');if(!response.ok)throw Error('asset unavailable');

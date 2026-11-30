@@ -1,4 +1,4 @@
-import init,{WebRenderer} from '../r1/pkg/zoria_renderer.js';
+import init,{WebRenderer} from '../r1/pkg-r4/zoria_renderer.js';
 const s=document.querySelector('#status'),button=document.querySelector('#toggle');
 try{
  await init();

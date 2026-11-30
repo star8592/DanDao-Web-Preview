@@ -24,7 +24,7 @@ live.onclick=async()=>{if(loading||running)return;loading=true;live.disabled=tru
   if(gpu.info.isFallbackAdapter)throw Error('检测到软件回退，不计入硬件测评');
   status.textContent='正在加载本地 GLB、Rust WASM 和 Three.js…';
   if(!navigator.gpu)throw Error('浏览器未提供 WebGPU；请使用支持 WebGPU 的 Chrome/Edge，或查看实测画面');
-  const [w,ref,response]=await Promise.all([import('../r1/pkg/zoria_renderer.js'),import('./reference.js'),fetch('../r1/model.glb')]);
+  const [w,ref,response]=await Promise.all([import('../r1/pkg-r4/zoria_renderer.js'),import('./reference.js'),fetch('../r1/model.glb')]);
   if(!response.ok)throw Error('资产加载失败');
   await w.default();const bytes=new Uint8Array(await response.arrayBuffer());
   z=await w.WebRenderer.create($('z-canvas'),bytes);t=await ref.createReference($('t-canvas'),bytes);
@@ -54,8 +54,8 @@ bench.onclick=async()=>{if(mode!=='live'||running)return;running=true;spinning=f
  status.textContent='顺序测试完成：每侧120帧预热、240帧采样。结果仅代表本设备及本场景。';
  }catch(e){if(token===epoch)status.textContent=e.message;}
  finally{if(token===epoch){running=false;angle.disabled=rotate.disabled=bench.disabled=live.disabled=false;loop();}else live.disabled=false;}};
-function diagnostic(){return {release:'Arena R3',url:location.href,viewport:[innerWidth,innerHeight],dpr:devicePixelRatio,userAgent:navigator.userAgent,webgpu:gpuInfo,mode};}
-function refreshDiagnostic(){const d=diagnostic();$('device-info').textContent='Arena R3 · '+d.viewport.join(' × ')+' · DPR '+d.dpr+' · 安全上下文 '+(d.webgpu.secure?'是':'否')+' · WebGPU '+(d.webgpu.available?'可用':'不可用')+' · '+d.webgpu.adapter+(d.webgpu.fallback===null?'':d.webgpu.fallback?' · 软件回退':' · 非软件回退');}
+function diagnostic(){return {release:'Arena R4',url:location.href,viewport:[innerWidth,innerHeight],dpr:devicePixelRatio,userAgent:navigator.userAgent,webgpu:gpuInfo,mode};}
+function refreshDiagnostic(){const d=diagnostic();$('device-info').textContent='Arena R4 · '+d.viewport.join(' × ')+' · DPR '+d.dpr+' · 安全上下文 '+(d.webgpu.secure?'是':'否')+' · WebGPU '+(d.webgpu.available?'可用':'不可用')+' · '+d.webgpu.adapter+(d.webgpu.fallback===null?'':d.webgpu.fallback?' · 软件回退':' · 非软件回退');}
 refreshDiagnostic();addEventListener('resize',refreshDiagnostic);
 if(navigator.gpu)navigator.gpu.requestAdapter().then(a=>{gpuInfo.adapter=a?(a.info.vendor||'未披露')+' / '+(a.info.architecture||'未披露'):'未找到适配器';gpuInfo.fallback=a?.info.isFallbackAdapter??null;refreshDiagnostic();}).catch(()=>{gpuInfo.adapter='检测失败';refreshDiagnostic();});
 $('copy-diagnostic').onclick=async()=>{const data=JSON.stringify(diagnostic(),null,2);try{await navigator.clipboard.writeText(data);$('copy-diagnostic').textContent='已复制';}catch{window.prompt('复制设备诊断',data);}};

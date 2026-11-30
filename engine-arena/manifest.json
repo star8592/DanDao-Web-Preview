@@ -1,5 +1,5 @@
 {
-  "release": "Arena R3",
+  "release": "Arena R4",
   "source": "ZoriaEngine",
   "assets": {
     "evidence/light-off.png": {
@@ -47,12 +47,12 @@
       "sha256": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f"
     },
     "web/arena/index.html": {
-      "bytes": 4291,
-      "sha256": "868a5443dd4b3e03160049896928fabe0fb0384930df0570d0e86521ce771ef7"
+      "bytes": 4660,
+      "sha256": "1fa9d98ff74e029fc9b910d3740975d1297b4fbfb310955721a5fd3e33167ce4"
     },
     "web/arena/main.js": {
-      "bytes": 6353,
-      "sha256": "bcb7ac101f27089d1b219fb2fccd9406addcdc9f934a523e6158be8ef7bb2a9f"
+      "bytes": 6356,
+      "sha256": "99a6c94a010666ace631b4398bef229a66368c9d84948cf3dc3332c81dcd0ce2"
     },
     "web/arena/reference.js": {
       "bytes": 2913,
@@ -66,29 +66,45 @@
       "bytes": 875748,
       "sha256": "52f389e4d92cd2ecda9466fb5207236c01a984a11ab18df63d9f173681f6bfde"
     },
-    "web/r1/pkg/zoria_renderer.js": {
-      "bytes": 66166,
-      "sha256": "f715f442c3ca945f53aef059c0e8cd511301fef7dc5b37eb21d3b93ff672bc4e"
+    "web/r1/pkg-r4/zoria_renderer.js": {
+      "bytes": 70630,
+      "sha256": "25bd4ab91b0dfc12adecbefb3f81cae229b0792d41c676b51fdca1565944701d"
     },
-    "web/r1/pkg/zoria_renderer_bg.wasm": {
-      "bytes": 1833902,
-      "sha256": "5160380355b62eca5016691ee8912463c27f7fe6369f9503c4f74989fade364b"
+    "web/r1/pkg-r4/zoria_renderer_bg.wasm": {
+      "bytes": 1919966,
+      "sha256": "ddbc273291f941c78ca843c5549b5f0523f3350475a43acde107df3c63bd15f3"
     },
     "web/r5b/index.html": {
       "bytes": 628,
       "sha256": "2f7eec8b701c722763315f3f59e1237ab8bcf97665ec7865c5bf38018e2763df"
     },
     "web/r5b/main.js": {
-      "bytes": 1222,
-      "sha256": "f109fa16c3a05dbc7626529603d37f8d6eb5691f029a21613bcce014495067a3"
+      "bytes": 1225,
+      "sha256": "247523dbb506c1b9a78a33414d820c4856b04be2335b31cfd1399f0216f00e04"
     },
     "web/r5c/index.html": {
       "bytes": 713,
       "sha256": "132017fcc7e2edd66815a75b8857fad0b1b697b3d8bbcf75b967daa8e9127cbb"
     },
     "web/r5c/main.js": {
-      "bytes": 1195,
-      "sha256": "7d473b396cf17ecbe6dbbabecbce63ed0288edd877486adf9de13ef0d2ace4fa"
+      "bytes": 1198,
+      "sha256": "d5b2f485f9638b1a8bd2a2b5f64d749a3b3cfc0a850d194739a8e802e0f395b3"
+    },
+    "web/r8b/index.html": {
+      "bytes": 1137,
+      "sha256": "b049316ca3f5eb8f44b10358f1f8f29b03727de0456b6cb0a7360e380b2a8aa4"
+    },
+    "web/r8b/main.js": {
+      "bytes": 2341,
+      "sha256": "0e5f8d87766ea092681e6c10604baebc6c125b4659a79fdeef5ea89c4be2ec81"
+    },
+    "web/r8b/worker.js": {
+      "bytes": 534,
+      "sha256": "54c993d8c33991ae0dde39aafcf86c3f84d60c3279c0e8a4cb6f72694713b002"
+    },
+    "web/r8b/zoria_world.wasm": {
+      "bytes": 33624,
+      "sha256": "f3cb9612a8a0cbf2f8c13ba7f7a98750882fb84355c4331738a379e905c62a89"
     },
     "licenses/DEPENDENCIES.txt": {
       "bytes": 10041,
