@@ -1,0 +1,3 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ZoriaEngine HDR</title>
+<style>body{margin:0;background:#10151c;color:#dce8ee;font:16px system-ui}main{max-width:1000px;margin:auto;padding:16px}canvas{width:100%;display:block}input{accent-color:#8abdaf}</style>
+<main><h1>HDR 浮点光照与曝光</h1><label>曝光 <input id="exposure" type="range" min="-2" max="2" step=".25" value="0"> <span id="value">1.00</span></label> <span id="status">加载中</span><canvas id="scene" width="960" height="640"></canvas><p>RGBA16Float 中间目标 → ACES-style 近似色调映射 → SDR 输出。</p></main><script type="module" src="./main.js"></script>

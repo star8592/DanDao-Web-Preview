@@ -33,6 +33,16 @@ export class WebRenderer {
         }
     }
     /**
+     * @param {number} clip
+     * @param {number} time
+     */
+    animate(clip, time) {
+        const ret = wasm.webrenderer_animate(this.__wbg_ptr, clip, time);
+        if (ret[1]) {
+            throw takeFromExternrefTable0(ret[0]);
+        }
+    }
+    /**
      * @param {number} angle
      * @returns {Promise<Uint8Array>}
      */
@@ -61,6 +71,28 @@ export class WebRenderer {
         return ret;
     }
     /**
+     * @param {HTMLCanvasElement} canvas
+     * @param {Uint8Array | number[]} bytes
+     * @returns {Promise<WebRenderer>}
+     */
+    static create_character(canvas, bytes) {
+        const ptr0 = passArray8ToWasm0(bytes, wasm.__wbindgen_malloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.webrenderer_create_character(canvas, ptr0, len0);
+        return ret;
+    }
+    /**
+     * @param {HTMLCanvasElement} canvas
+     * @param {Uint8Array | number[]} bytes
+     * @returns {Promise<WebRenderer>}
+     */
+    static create_hdr(canvas, bytes) {
+        const ptr0 = passArray8ToWasm0(bytes, wasm.__wbindgen_malloc);
+        const len0 = WASM_VECTOR_LEN;
+        const ret = wasm.webrenderer_create_hdr(canvas, ptr0, len0);
+        return ret;
+    }
+    /**
      * @param {number} angle
      * @param {number} steps
      */
@@ -81,6 +113,15 @@ export class WebRenderer {
         }
     }
     /**
+     * @param {number} v
+     */
+    set_exposure(v) {
+        const ret = wasm.webrenderer_set_exposure(this.__wbg_ptr, v);
+        if (ret[1]) {
+            throw takeFromExternrefTable0(ret[0]);
+        }
+    }
+    /**
      * @param {Float32Array | number[]} values
      */
     set_point_lights(values) {
@@ -90,6 +131,12 @@ export class WebRenderer {
         if (ret[1]) {
             throw takeFromExternrefTable0(ret[0]);
         }
+    }
+    /**
+     * @param {boolean} enabled
+     */
+    set_shadows(enabled) {
+        wasm.webrenderer_set_shadows(this.__wbg_ptr, enabled);
     }
     /**
      * @param {boolean} cull
@@ -267,6 +314,9 @@ function __wbg_get_imports() {
         __wbg_drawIndexed_68637ebab6dd8d6e: function(arg0, arg1, arg2, arg3, arg4, arg5) {
             arg0.drawIndexed(arg1 >>> 0, arg2 >>> 0, arg3 >>> 0, arg4, arg5 >>> 0);
         },
+        __wbg_draw_ad0811de56a2d768: function(arg0, arg1, arg2, arg3, arg4) {
+            arg0.draw(arg1 >>> 0, arg2 >>> 0, arg3 >>> 0, arg4 >>> 0);
+        },
         __wbg_end_414453a89205612c: function(arg0) {
             arg0.end();
         },
@@ -279,6 +329,10 @@ function __wbg_get_imports() {
         },
         __wbg_finish_cfaeede3baf55be1: function(arg0, arg1) {
             const ret = arg0.finish(arg1);
+            return ret;
+        },
+        __wbg_getBindGroupLayout_cad8805dbabaab72: function(arg0, arg1) {
+            const ret = arg0.getBindGroupLayout(arg1 >>> 0);
             return ret;
         },
         __wbg_getBindGroupLayout_fb57edd4e8a62514: function(arg0, arg1) {
@@ -1059,12 +1113,12 @@ function __wbg_get_imports() {
             arg0.writeTexture(arg1, getArrayU8FromWasm0(arg2, arg3), arg4, arg5);
         }, arguments); },
         __wbindgen_generic_0000000000000001: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 598, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 616, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen_2514664e3b2c9a7c___convert__closures_____invoke___wasm_bindgen_2514664e3b2c9a7c___JsValue______true_);
             return ret;
         },
         __wbindgen_generic_0000000000000002: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 645, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 663, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen_2514664e3b2c9a7c___convert__closures_____invoke___wasm_bindgen_2514664e3b2c9a7c___JsValue__core_d941ad8722425d2e___result__Result_____wasm_bindgen_2514664e3b2c9a7c___JsError___true_);
             return ret;
         },

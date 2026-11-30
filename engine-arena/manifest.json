@@ -1,5 +1,5 @@
 {
-  "release": "Arena R2",
+  "release": "Arena R3",
   "source": "ZoriaEngine",
   "assets": {
     "evidence/light-off.png": {
@@ -47,32 +47,48 @@
       "sha256": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f"
     },
     "web/arena/index.html": {
-      "bytes": 3837,
-      "sha256": "aac91ce27894252782dc8a26a06f4970e2edab5aa9844bede08eb8a48e1b0bf5"
+      "bytes": 4291,
+      "sha256": "868a5443dd4b3e03160049896928fabe0fb0384930df0570d0e86521ce771ef7"
     },
     "web/arena/main.js": {
       "bytes": 6353,
-      "sha256": "71bb4665e063289983460c54b93c36eb6f033a5addcc05626ce648eccdfb23f8"
+      "sha256": "bcb7ac101f27089d1b219fb2fccd9406addcdc9f934a523e6158be8ef7bb2a9f"
     },
     "web/arena/reference.js": {
       "bytes": 2913,
       "sha256": "e91623c68c29a66ff58964806fcc098d6fc52dbbc219d6e052d3b5fd5f1ca03f"
     },
     "web/arena/style.css": {
-      "bytes": 2494,
-      "sha256": "b733e9c829c9df3f38b9b4ee6cabbc94dcee1b1f04203fcdd67bceb61ad2c5a3"
+      "bytes": 2609,
+      "sha256": "74749da9724d26544d698bba397209320ca02a035f20b642ca325fc6cf67efaf"
     },
     "web/r1/model.glb": {
       "bytes": 875748,
       "sha256": "52f389e4d92cd2ecda9466fb5207236c01a984a11ab18df63d9f173681f6bfde"
     },
     "web/r1/pkg/zoria_renderer.js": {
-      "bytes": 64431,
-      "sha256": "8c2812944b58912394447deb4940281ec4a9bd97ead8893eaa8d14972bcbb4ad"
+      "bytes": 66166,
+      "sha256": "f715f442c3ca945f53aef059c0e8cd511301fef7dc5b37eb21d3b93ff672bc4e"
     },
     "web/r1/pkg/zoria_renderer_bg.wasm": {
-      "bytes": 1684671,
-      "sha256": "97d48d40dff43699578963443e15b73b8f2b4f496a9f676cadfd241a96865bcd"
+      "bytes": 1833902,
+      "sha256": "5160380355b62eca5016691ee8912463c27f7fe6369f9503c4f74989fade364b"
+    },
+    "web/r5b/index.html": {
+      "bytes": 628,
+      "sha256": "2f7eec8b701c722763315f3f59e1237ab8bcf97665ec7865c5bf38018e2763df"
+    },
+    "web/r5b/main.js": {
+      "bytes": 1222,
+      "sha256": "f109fa16c3a05dbc7626529603d37f8d6eb5691f029a21613bcce014495067a3"
+    },
+    "web/r5c/index.html": {
+      "bytes": 713,
+      "sha256": "132017fcc7e2edd66815a75b8857fad0b1b697b3d8bbcf75b967daa8e9127cbb"
+    },
+    "web/r5c/main.js": {
+      "bytes": 1195,
+      "sha256": "7d473b396cf17ecbe6dbbabecbce63ed0288edd877486adf9de13ef0d2ace4fa"
     },
     "licenses/DEPENDENCIES.txt": {
       "bytes": 10041,
